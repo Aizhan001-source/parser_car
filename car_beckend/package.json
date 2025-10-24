@@ -1,0 +1,14 @@
+{
+  "name": "car_backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0",
+    "sequelize": "^6.37.1",
+    "pg": "^8.11.3"
+  }
+}
